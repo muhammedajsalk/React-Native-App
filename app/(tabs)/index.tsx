@@ -1,5 +1,5 @@
 import { Image } from 'expo-image';
-import { Platform, StyleSheet, View,TextInput } from 'react-native';
+import { Platform, StyleSheet, View, TextInput, Text } from 'react-native';
 
 import { HelloWave } from '@/components/hello-wave';
 import ParallaxScrollView from '@/components/parallax-scroll-view';
@@ -9,10 +9,10 @@ import { Link } from 'expo-router';
 
 export default function HomeScreen() {
   return (
-    <View style={{flex:1, backgroundColor:'green'}}>
-          <View style={{height:200,width:200,backgroundColor:"red"}}></View>
-          <View style={{height:200,width:200,backgroundColor:"yellow"}}></View>
-          <View style={{height:200,width:200,backgroundColor:"black"}}></View>
+    <View style={{ flex: 1, backgroundColor: 'green', padding: 120 }}>
+      <TextInput>
+        Hello world
+      </TextInput>
     </View>
   );
 }
